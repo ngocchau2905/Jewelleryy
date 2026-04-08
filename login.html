@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Crystal Jewellery</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <div class="nav-inner">
+                <a class="brand" href="index.html">
+                    <span class="brand-mark">CJ</span>
+                    <span class="brand-title"><strong>Crystal Jewellery</strong><small>Elegant artisan jewelry</small></span>
+                </a>
+                <nav class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="login.html" class="active">Login</a>
+                    <a href="register.html">Register</a>
+                    <a href="profile.html">Profile</a>
+                    <a href="cart.html">My Cart</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section class="container auth-section">
+                <div class="section-heading">
+                    <h1>Login to Your Account</h1>
+                    <p>Users access shopping features, while staff and admin can manage store pages in a demo experience.</p>
+                </div>
+
+                <div class="form-card auth-card">
+                    <h3>Member Login</h3>
+                    <div class="flash flash-error" style="display:none;"></div>
+                    <form action="#" method="post" id="login-form" data-validate-form data-form-type="login" novalidate>
+                        <label>
+                            Email Address
+                            <input type="email" name="email" placeholder="you@example.com" required>
+                        </label>
+                        <label>
+                            Password
+                            <div class="password-field">
+                                <input id="login-password" type="password" name="password" placeholder="Enter password" required>
+                                <button type="button" class="password-toggle" data-target="login-password" aria-label="Hiện mật khẩu">Hiện</button>
+                            </div>
+                        </label>
+                        <button type="submit">Login</button>
+                    </form>
+                    <p class="muted" style="margin-top: 12px;">Don't have an account? <a href="register.html">Register now</a>.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container footer-grid">
+                <div>
+                    <h3>Crystal Jewellery</h3>
+                    <p>Elegant jewellery collections with a streamlined experience for every visitor.</p>
+                </div>
+                <div>
+                    <h4>Store Hours</h4>
+                    <p>Mon - Sat: 9:00 AM - 8:00 PM</p>
+                    <p>Sun: 10:00 AM - 6:00 PM</p>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <p>123 Diamond Street, Ho Chi Minh City</p>
+                    <p>support@crystaljewellery.com</p>
+                </div>
+            </div>
+        </footer>
+        <script src="assets/js/main.js"></script>
+    </div>
+</body>
+</html>
